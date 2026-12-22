@@ -1,0 +1,11 @@
+.env
+twinserviceAccountKey.json
+*serviceAccountKey*.json
+*.json
+node_modules/
+tasks/
+__pycache__/
+.venv/
+venv/
+blinkit_profile
+nexora_profile/
